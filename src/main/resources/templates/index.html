@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" class="no-js">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#3e454c">
+
+    <title>Dashboard</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" th:href="@{/css/bootstrap.min.css}">
+    <link rel="stylesheet" th:href="@{/css/font-awesome.min.css}">
+    <link rel="stylesheet" th:href="@{/css/dataTables.bootstrap.min.css}">
+    <link rel="stylesheet" th:href="@{/css/bootstrap-social.css}">
+    <link rel="stylesheet" th:href="@{/css/bootstrap-select.css}">
+    <link rel="stylesheet" th:href="@{/css/fileinput.min.css}">
+    <link rel="stylesheet" th:href="@{/css/awesome-bootstrap-checkbox.css}">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="brand clearfix">
+    <a href="/" class="logo">
+        <img src="" class="img-responsive" alt="Logo">
+    </a>
+
+    <span class="menu-btn">
+        <i class="fa fa-bars"></i>
+    </span>
+
+    <ul class="ts-profile-nav">
+        <li><a href="#">Help</a></li>
+        <li><a href="#">Settings</a></li>
+        <li class="ts-account">
+            <a href="#">
+                <img src="" class="ts-avatar hidden-side" alt="Avatar">
+                Account <i class="fa fa-angle-down hidden-side"></i>
+            </a>
+            <ul>
+                <li><a href="#">My Account</a></li>
+                <li><a href="#">Edit Account</a></li>
+                <li><a href="#">Logout</a></li>
+            </ul>
+        </li>
+    </ul>
+</header>
+
+<!-- ================= MAIN CONTENT ================= -->
+<div class="ts-main-content">
+
+    <!-- ===== SIDEBAR ===== -->
+    <nav class="ts-sidebar">
+        <ul class="ts-sidebar-menu">
+
+            <li class="ts-label">Search</li>
+            <li>
+                <input type="text" class="ts-sidebar-search" placeholder="Search here...">
+            </li>
+
+            <li class="ts-label">Main</li>
+
+            <li class="open">
+                <a href="#"><i class="fa fa-dashboard"></i> Dashboard</a>
+            </li>
+
+            <li>
+                <a href="#"><i class="fa fa-desktop"></i> UI Elements</a>
+                <ul>
+                    <li><a href="#">Panels & Wells</a></li>
+                    <li><a href="#">Buttons</a></li>
+                    <li><a href="#">Notifications</a></li>
+                    <li><a href="#">Typography</a></li>
+                    <li><a href="#">Icons</a></li>
+                    <li><a href="#">Grid</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#"><i class="fa fa-table"></i> Tables</a></li>
+            <li><a href="#"><i class="fa fa-edit"></i> Forms</a></li>
+            <li><a href="#"><i class="fa fa-pie-chart"></i> Charts</a></li>
+
+            <li>
+                <a href="#"><i class="fa fa-sitemap"></i> Multi-Level</a>
+                <ul>
+                    <li><a href="#">2nd level</a></li>
+                    <li>
+                        <a href="#">3rd level</a>
+                        <ul>
+                            <li><a href="#">Item</a></li>
+                            <li><a href="#">Item</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+
+        </ul>
+    </nav>
+
+    <!-- ===== PAGE CONTENT ===== -->
+    <main class="content-wrapper">
+        <!-- contenu dynamique ici -->
+    </main>
+
+</div>
+
+<!-- ================= JS ================= -->
+<script th:src="@{/js/jquery.min.js}"></script>
+<script th:src="@{/js/bootstrap.min.js}"></script>
+<script th:src="@{/js/bootstrap-select.min.js}"></script>
+<script th:src="@{/js/jquery.dataTables.min.js}"></script>
+<script th:src="@{/js/dataTables.bootstrap.min.js}"></script>
+<script th:src="@{/js/Chart.min.js}"></script>
+<script th:src="@{/js/fileinput.js}"></script>
+<script th:src="@{/js/chartData.js}"></script>
+<script th:src="@{/js/main.js}"></script>
+
+</body>
+</html>
